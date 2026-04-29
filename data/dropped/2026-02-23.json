@@ -1,0 +1,122 @@
+[
+  {
+    "source_id": "yachtworld.co.uk",
+    "listing_id": "9099788",
+    "name": "2006 Kral 700 Classic",
+    "model": "PRINCESS V40",
+    "year": null,
+    "price": 59950.0,
+    "currency": "GBP",
+    "price_gbp": 59950.0,
+    "location": "Chertsey, Surrey",
+    "url": "https://www.yachtworld.co.uk/yacht/2006-kral-700-classic-9099788/",
+    "image_url": "https://images.boatsgroup.com/resize/1/97/88/9099788_20231023050058630_1_XLARGE.jpg?w=400&h=267&t=1698062992000&exact&format=webp",
+    "first_seen_date": "2026-02-23",
+    "retrieved_at": "2026-02-23T14:08:46.858048+00:00",
+    "source_timestamp": null,
+    "drop_reason": "model_mismatch",
+    "expected_models": [
+      "PRINCESS V40"
+    ]
+  },
+  {
+    "source_id": "yachtworld.co.uk",
+    "listing_id": "9771563",
+    "name": "2008 Linssen Grand Sturdy 380 AC",
+    "model": "PRINCESS V40",
+    "year": null,
+    "price": 149995.0,
+    "currency": "GBP",
+    "price_gbp": 149995.0,
+    "location": "Shepperton, Surrey",
+    "url": "https://www.yachtworld.co.uk/yacht/2008-linssen-grand-sturdy-380-ac-9771563/",
+    "image_url": "https://images.boatsgroup.com/resize/1/15/63/2008-linssen-grand-sturdy-380-ac-power-9771563-20250425063109492-1_XLARGE.jpg?w=400&h=267&t=1745587871000&exact&format=webp",
+    "first_seen_date": "2026-02-23",
+    "retrieved_at": "2026-02-23T14:08:46.858175+00:00",
+    "source_timestamp": null,
+    "drop_reason": "model_mismatch",
+    "expected_models": [
+      "PRINCESS V40"
+    ]
+  },
+  {
+    "source_id": "yachtworld.co.uk",
+    "listing_id": "9791643",
+    "name": "1993 Aquanaut Beauty 1200 AK",
+    "model": "PRINCESS V40",
+    "year": null,
+    "price": 89950.0,
+    "currency": "GBP",
+    "price_gbp": 89950.0,
+    "location": "Shepperton, Surrey",
+    "url": "https://www.yachtworld.co.uk/yacht/1993-aquanaut-beauty-1200-ak-9791643/",
+    "image_url": "https://images.boatsgroup.com/resize/1/16/43/1993-aquanaut-beauty-1200-ak-power-9791643-20250512232909681-1_XLARGE.jpg?w=400&h=267&t=1747118128000&exact&format=webp",
+    "first_seen_date": "2026-02-23",
+    "retrieved_at": "2026-02-23T14:08:46.858305+00:00",
+    "source_timestamp": null,
+    "drop_reason": "model_mismatch",
+    "expected_models": [
+      "PRINCESS V40"
+    ]
+  },
+  {
+    "source_id": "boatsandoutboards.co.uk",
+    "listing_id": "9618118",
+    "name": "1973 Freeman 26",
+    "model": "PRINCESS V40",
+    "year": null,
+    "price": 6950.0,
+    "currency": "GBP",
+    "price_gbp": 6950.0,
+    "location": "Chertsey, Surrey",
+    "url": "https://www.boatsandoutboards.co.uk/boat/1973-freeman-26-9618118/",
+    "image_url": "https://images.boatsgroup.com/resize/1/81/18/1973-freeman-26-power-9618118-20241121025408726-1_XLARGE.jpg?w=400&h=267&t=1732186577000&exact&format=webp",
+    "first_seen_date": "2026-02-23",
+    "retrieved_at": "2026-02-23T14:08:59.723198+00:00",
+    "source_timestamp": null,
+    "drop_reason": "model_mismatch",
+    "expected_models": [
+      "PRINCESS V40"
+    ]
+  },
+  {
+    "source_id": "boatsandoutboards.co.uk",
+    "listing_id": "9771563",
+    "name": "2008 Linssen Grand Sturdy 380 AC",
+    "model": "PRINCESS V40",
+    "year": null,
+    "price": 149995.0,
+    "currency": "GBP",
+    "price_gbp": 149995.0,
+    "location": "Shepperton, Surrey",
+    "url": "https://www.boatsandoutboards.co.uk/boat/2008-linssen-grand-sturdy-380-ac-9771563/",
+    "image_url": "https://images.boatsgroup.com/resize/1/15/63/2008-linssen-grand-sturdy-380-ac-power-9771563-20250425063109492-1_XLARGE.jpg?w=400&h=267&t=1745587871000&exact&format=webp",
+    "first_seen_date": "2026-02-23",
+    "retrieved_at": "2026-02-23T14:08:59.723333+00:00",
+    "source_timestamp": null,
+    "drop_reason": "model_mismatch",
+    "expected_models": [
+      "PRINCESS V40"
+    ]
+  },
+  {
+    "source_id": "boatsandoutboards.co.uk",
+    "listing_id": "9821494",
+    "name": "2023 Nelson 18",
+    "model": "PRINCESS V40",
+    "year": null,
+    "price": 39950.0,
+    "currency": "GBP",
+    "price_gbp": 39950.0,
+    "location": "Frogmore, Devon",
+    "url": "https://www.boatsandoutboards.co.uk/boat/2023-nelson-18-9821494/",
+    "image_url": "https://images.boatsgroup.com/resize/1/14/94/2023-nelson-18-power-9821494-20250530142855977-1_XLARGE.jpg?w=400&h=267&t=1748640754000&exact&format=webp",
+    "first_seen_date": "2026-02-23",
+    "retrieved_at": "2026-02-23T14:08:59.723462+00:00",
+    "source_timestamp": null,
+    "drop_reason": "model_mismatch",
+    "expected_models": [
+      "PRINCESS V40"
+    ]
+  }
+]

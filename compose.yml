@@ -1,0 +1,50 @@
+services:
+  server:
+    build:
+      context: .
+      dockerfile: server/Dockerfile
+    restart: unless-stopped
+    environment:
+      PORT: "4000"
+      TZ: Europe/London
+      YF_NOCO_URL: ${YF_NOCO_URL:-}
+      YF_NOCO_TOKEN: ${YF_NOCO_TOKEN:-}
+      YF_NOCO_BASE_ID: ${YF_NOCO_BASE_ID:-}
+      YF_NOCO_SOURCE_ID: ${YF_NOCO_SOURCE_ID:-}
+      YF_NOCO_TABLE_LISTINGS: ${YF_NOCO_TABLE_LISTINGS:-}
+      YF_NOCO_TABLE_LISTING_RUNS: ${YF_NOCO_TABLE_LISTING_RUNS:-}
+      YF_NOCO_TABLE_LISTINGS_ID: ${YF_NOCO_TABLE_LISTINGS_ID:-}
+      YF_NOCO_TABLE_LISTING_RUNS_ID: ${YF_NOCO_TABLE_LISTING_RUNS_ID:-}
+      YF_NOCO_IGNORE_DUPLICATES: ${YF_NOCO_IGNORE_DUPLICATES:-true}
+      YF_NOCO_BATCH_SIZE: ${YF_NOCO_BATCH_SIZE:-200}
+    volumes:
+      - ./config:/app/config
+      - ./data:/app/data
+      - ./reports:/app/reports
+      - ./logs:/app/logs
+      - ./run:/app/run
+    expose:
+      - "4000"
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:4000/api/health').then((res) => process.exit(res.ok ? 0 : 1)).catch(() => process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  ui:
+    build:
+      context: .
+      dockerfile: ui/Dockerfile
+    depends_on:
+      server:
+        condition: service_healthy
+    restart: unless-stopped
+    ports:
+      - "8082:80"

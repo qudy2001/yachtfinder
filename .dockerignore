@@ -1,0 +1,10 @@
+.DS_Store
+.git
+.venv
+**/__pycache__/
+**/*.pyc
+logs/*
+run/*
+server/node_modules
+ui/dist
+ui/node_modules

@@ -1,0 +1,8 @@
+/run/
+/logs/
+.DS_Store
+*.pyc
+**/__pycache__/
+server/node_modules/
+ui/node_modules/
+ui/dist/
